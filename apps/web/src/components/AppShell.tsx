@@ -92,7 +92,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
 
   return (
-    <div className="relative min-h-screen w-full overflow-x-hidden">
+    <div className="relative min-h-screen w-full max-w-[100vw] overflow-x-hidden">
       <GlobalAudioEngine />
 
       {/* Dynamic Ambient Blurred Album-Art Backdrop */}
@@ -193,7 +193,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Link href="/" className="flex items-center gap-2 md:hidden"><SonicWaveLogo size={32} /><span className="text-sm font-bold text-white">SonicWave</span></Link>
             {!isOnline && <span className="flex items-center gap-1.5 rounded-full border border-amber-400/30 bg-amber-500/15 px-3 py-1 text-[11px] font-medium text-amber-200"><WifiOff className="h-3 w-3" /> Offline Shell</span>}
           </div>
-          <div className="relative flex items-center gap-2.5">
+          <div className="relative flex shrink-0 items-center gap-1 sm:gap-2.5">
             <button onClick={() => setUpgradeModalOpen(true)} className="glass-pill rounded-full px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-white transition hover:border-[#22e58b]/40 hover:bg-white/[0.12] sm:px-5 sm:py-2 sm:text-[11px]">UPGRADE</button>
             <button onClick={() => { setNotifOpen((v) => !v); setMoreOpen(false); setProfileOpen(false); }} aria-label="Notifications" className="relative flex h-10 w-10 items-center justify-center rounded-full text-white/90 transition hover:bg-white/10">
               <Bell className="h-5 w-5" />

@@ -60,7 +60,7 @@ export function HeroPlayerCard() {
       aria-label="Now Playing Hero Player"
       className="relative mx-auto w-full max-w-[1040px]"
     >
-      <div className="glass-hero relative grid grid-cols-1 overflow-hidden rounded-[28px] md:grid-cols-[42%_58%]">
+      <div className="glass-hero relative grid w-full max-w-full grid-cols-1 overflow-hidden rounded-[24px] sm:rounded-[28px] md:grid-cols-[42%_58%]">
         {/* Left Album Artwork Panel */}
         <div
           onClick={() => setFullScreenOpen(true)}
@@ -303,8 +303,8 @@ export function HeroPlayerCard() {
           </div>
 
           {/* Bottom Floating Glass Volume & Utility Pill */}
-          <div className="glass-pill-bar flex items-center justify-between gap-4 rounded-full px-5 py-3">
-            <div className="flex flex-1 items-center gap-3">
+          <div className="glass-pill-bar flex w-full min-w-0 items-center justify-between gap-2 rounded-full px-3 py-2.5 sm:gap-4 sm:px-5 sm:py-3">
+            <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3">
               <button
                 onClick={toggleMute}
                 aria-label={isMuted ? "Unmute" : "Mute"}
@@ -320,7 +320,7 @@ export function HeroPlayerCard() {
                 step={0.01}
                 value={isMuted ? 0 : volume}
                 onChange={(e) => setVolume(Number(e.target.value))}
-                className="sw-slider h-5 w-full max-w-[180px]"
+                className="sw-slider h-5 min-w-0 flex-1 max-w-[180px]"
                 style={{
                   background: `linear-gradient(to right, #38bdf8 0%, #22e58b ${volPct}%, rgba(255,255,255,0.2) ${volPct}%, rgba(255,255,255,0.2) 100%)`,
                   backgroundSize: "100% 4px",
@@ -330,7 +330,7 @@ export function HeroPlayerCard() {
               />
             </div>
 
-            <div className="flex items-center gap-1.5 sm:gap-2">
+            <div className="flex shrink-0 items-center gap-0.5 sm:gap-2">
               <button
                 onClick={() => setEqOpen(true)}
                 title="Equalizer & Audio Presets"
