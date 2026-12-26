@@ -4,6 +4,12 @@
 
 An advanced full-stack music streaming platform featuring a glassmorphic obsidian-and-mint UI, personalized hybrid machine learning recommendations, real-time Web Audio API DSP (7-band equalizer + 4-mode FFT visualizer), social listening rooms, listening analytics, and a normalized 35-table Supabase PostgreSQL architecture.
 
+**Live Production App**: https://sonicwave-web.vercel.app  
+**GitHub Repository**: https://github.com/Codewizard1312/sonicwave  
+**Portfolio Thumbnail**: [assets/sonicwave-portfolio-thumbnail.png](assets/sonicwave-portfolio-thumbnail.png)
+
+![SonicWave Portfolio Preview](assets/sonicwave-portfolio-thumbnail.png)
+
 ---
 
 ## Core Features
