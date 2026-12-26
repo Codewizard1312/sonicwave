@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-26T17:26:13.742684+00:00",
+  "data_disclosure": "Evaluated on 80 synthetic persona-driven demo users (clearly labeled synthetic_interactions.csv) over real verified Audius catalog metadata and derived audio feature priors.",
+  "catalog_size": 148,
+  "n_synthetic_users": 80,
+  "train_interactions": 1245,
+  "test_interactions": 355,
+  "split_strategy": "Per-user 80/20 holdout",
+  "n_clusters": 6,
+  "models": [
+    {
+      "model": "Popularity Baseline",
+      "k": 10,
+      "precision_at_k": 0.0325,
+      "recall_at_k": 0.0685,
+      "ndcg_at_k": 0.053,
+      "map_at_k": 0.0232,
+      "catalog_coverage": 0.1149,
+      "intra_list_diversity": 0.6104
+    },
+    {
+      "model": "Content-Based (Audio + TF-IDF)",
+      "k": 10,
+      "precision_at_k": 0.0762,
+      "recall_at_k": 0.1683,
+      "ndcg_at_k": 0.1276,
+      "map_at_k": 0.0578,
+      "catalog_coverage": 0.9865,
+      "intra_list_diversity": 0.4538
+    },
+    {
+      "model": "Collaborative Filtering (SVD)",
+      "k": 10,
+      "precision_at_k": 0.0625,
+      "recall_at_k": 0.1377,
+      "ndcg_at_k": 0.1083,
+      "map_at_k": 0.0495,
+      "catalog_coverage": 0.8378,
+      "intra_list_diversity": 0.8807
+    },
+    {
+      "model": "Hybrid Ranker + Diversity (MMR)",
+      "k": 10,
+      "precision_at_k": 0.0625,
+      "recall_at_k": 0.1363,
+      "ndcg_at_k": 0.1095,
+      "map_at_k": 0.0509,
+      "catalog_coverage": 0.973,
+      "intra_list_diversity": 0.5638
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SonicWave",
+  "short_name": "SonicWave",
+  "description": "Your Music. Your Mood. Your World.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070e12",
+  "theme_color": "#22e58b",
+  "icons": [{ "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

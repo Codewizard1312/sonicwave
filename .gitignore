@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Env & secrets
+.env
+.env.local
+.env*.local
+*.pem
+*.key
+
+# Test & build outputs
+playwright-report/
+test-results/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
